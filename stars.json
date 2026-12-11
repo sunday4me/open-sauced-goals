@@ -1,27 +1,27 @@
 [
   {
     "full_name": "AndrewStetsenko/tech-jobs-with-relocation",
-    "stargazers_count": 4611,
-    "open_issues_count": 17,
-    "forks_count": 477
+    "stargazers_count": 4616,
+    "open_issues_count": 19,
+    "forks_count": 479
   },
   {
     "full_name": "pbatard/rufus",
-    "stargazers_count": 38629,
-    "open_issues_count": 12,
-    "forks_count": 3218
+    "stargazers_count": 38652,
+    "open_issues_count": 14,
+    "forks_count": 3223
   },
   {
     "full_name": "jgraph/drawio-desktop",
-    "stargazers_count": 64333,
+    "stargazers_count": 64385,
     "open_issues_count": 5,
-    "forks_count": 5819
+    "forks_count": 5820
   },
   {
     "full_name": "sashabaranov/go-openai",
-    "stargazers_count": 10810,
-    "open_issues_count": 231,
-    "forks_count": 1728
+    "stargazers_count": 10812,
+    "open_issues_count": 233,
+    "forks_count": 1727
   },
   {
     "full_name": "iden3/go-iden3-crypto",
@@ -31,13 +31,13 @@
   },
   {
     "full_name": "kubeshark/kubeshark",
-    "stargazers_count": 12161,
-    "open_issues_count": 155,
-    "forks_count": 564
+    "stargazers_count": 12173,
+    "open_issues_count": 159,
+    "forks_count": 565
   },
   {
     "full_name": "graphql/graphql-spec",
-    "stargazers_count": 14601,
+    "stargazers_count": 14598,
     "open_issues_count": 194,
     "forks_count": 1155
   },
@@ -49,15 +49,15 @@
   },
   {
     "full_name": "jestjs/jest",
-    "stargazers_count": 45492,
-    "open_issues_count": 306,
-    "forks_count": 6803
+    "stargazers_count": 45486,
+    "open_issues_count": 309,
+    "forks_count": 6795
   },
   {
     "full_name": "reduxjs/redux",
-    "stargazers_count": 61435,
-    "open_issues_count": 19,
-    "forks_count": 15042
+    "stargazers_count": 61434,
+    "open_issues_count": 20,
+    "forks_count": 15036
   },
   {
     "full_name": "datasciencescoop/Data-Science-Tutorials",
@@ -79,19 +79,19 @@
   },
   {
     "full_name": "AlexTheAnalyst/Excel-Tutorial",
-    "stargazers_count": 519,
+    "stargazers_count": 522,
     "open_issues_count": 16,
-    "forks_count": 362
+    "forks_count": 361
   },
   {
     "full_name": "FoundationAgents/MetaGPT",
-    "stargazers_count": 71593,
-    "open_issues_count": 176,
-    "forks_count": 9146
+    "stargazers_count": 71623,
+    "open_issues_count": 181,
+    "forks_count": 9142
   },
   {
     "full_name": "paularmstrong/normalizr",
-    "stargazers_count": 20773,
+    "stargazers_count": 20770,
     "open_issues_count": 22,
     "forks_count": 851
   },
@@ -99,7 +99,7 @@
     "full_name": "immutable-js/immutable-js",
     "stargazers_count": 33013,
     "open_issues_count": 161,
-    "forks_count": 1871
+    "forks_count": 1870
   },
   {
     "full_name": "Khan/aphrodite",
@@ -109,9 +109,9 @@
   },
   {
     "full_name": "react/create-react-app",
-    "stargazers_count": 103201,
+    "stargazers_count": 103195,
     "open_issues_count": 2405,
-    "forks_count": 26787
+    "forks_count": 26779
   },
   {
     "full_name": "javascriptdata/Data-aRT",
@@ -127,51 +127,51 @@
   },
   {
     "full_name": "codebangkok/golang",
-    "stargazers_count": 210,
+    "stargazers_count": 211,
     "open_issues_count": 3,
     "forks_count": 70
   },
   {
     "full_name": "grpc/grpc-go",
     "stargazers_count": 23138,
-    "open_issues_count": 230,
-    "forks_count": 4848
+    "open_issues_count": 227,
+    "forks_count": 4858
   },
   {
     "full_name": "sirupsen/logrus",
-    "stargazers_count": 25787,
+    "stargazers_count": 25776,
     "open_issues_count": 67,
-    "forks_count": 2398
+    "forks_count": 2391
   },
   {
     "full_name": "OptimalBits/bull",
-    "stargazers_count": 16268,
+    "stargazers_count": 16267,
     "open_issues_count": 149,
     "forks_count": 1387
   },
   {
     "full_name": "Automattic/kue",
-    "stargazers_count": 9415,
+    "stargazers_count": 9413,
     "open_issues_count": 286,
     "forks_count": 848
   },
   {
     "full_name": "redis/node-redis",
-    "stargazers_count": 17603,
-    "open_issues_count": 83,
-    "forks_count": 2006
+    "stargazers_count": 17605,
+    "open_issues_count": 86,
+    "forks_count": 2012
   },
   {
     "full_name": "sinonjs/sinon",
-    "stargazers_count": 9748,
-    "open_issues_count": 47,
-    "forks_count": 822
+    "stargazers_count": 9747,
+    "open_issues_count": 48,
+    "forks_count": 823
   },
   {
     "full_name": "remy/nodemon",
-    "stargazers_count": 26660,
+    "stargazers_count": 26656,
     "open_issues_count": 17,
-    "forks_count": 1736
+    "forks_count": 1737
   },
   {
     "full_name": "nodejs/examples",
